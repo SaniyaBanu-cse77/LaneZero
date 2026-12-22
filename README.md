@@ -22,7 +22,7 @@ The project demonstrates real-time rendering, game-loop architecture, object-ori
 
 ---
 
-# ✨ Features
+# ✨ Features :
 
 | Feature | Description |
 |----------|-------------|
