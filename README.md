@@ -221,6 +221,6 @@ Licensed under the MIT License.
 
 ⭐ If you like this project, consider giving it a **Star**.
 
-Built with ❤️ using Java.
+Built with using Java.
 
 </p>
