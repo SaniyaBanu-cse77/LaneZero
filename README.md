@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/MIT-License-black?style=for-the-badge">
 </p>
 
-# 🏎️ LaneZero
+# 🏎️ Arcade Racer 2D
 
 > A modern **2D Arcade Racing Game** built entirely with **Java Swing** and **Java2D**, featuring intelligent traffic AI, procedural gameplay, power-ups, garage upgrades, particle effects, retro audio, and an endless arcade racing experience.
 
@@ -14,9 +14,11 @@
 
 # 🎮 Overview
 
-LaneZero is a desktop arcade racing game inspired by classic endless highway racers.
+Arcade Racer 2D is a desktop arcade racing game inspired by classic endless highway racers.
 
 Players must survive increasingly difficult traffic, collect coins, unlock upgrades, activate power-ups, and achieve the highest score while avoiding collisions.
+
+https://rishee01.itch.io/arcade-racer-2d
 
 The project demonstrates real-time rendering, game-loop architecture, object-oriented programming, collision detection, AI, resource management, and Java desktop development.
 
@@ -75,7 +77,7 @@ Collision  Particles
 # 📂 Project Structure
 
 ```text
-LaneZero
+ArcadeRacer2D
 │
 ├── Racing.java
 ├── GamePanel.java
@@ -132,13 +134,13 @@ LaneZero
 ## Clone
 
 ```bash
-git clone https://github.com/yuna-vl/LaneZero.git
+git clone https://github.com/rishee01/arcade-racer-2d.git
 ```
 
 ## Enter Project
 
 ```bash
-cd LaneZero
+cd arcade-racer-2d
 ```
 
 ## Compile
